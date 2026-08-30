@@ -1,7 +1,7 @@
 {
   "name": "FFBuddy",
-  "version": "1.0.0",
-  "description": "",
+  "version": "0.1.0",
+  "description": "A user-friendly CLI wrapper around FFmpeg",
   "main": "index.js",
   "bin": {
     "ffbuddy": "./dist/index.js"
@@ -39,5 +39,9 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.68.0",
     "vitest": "^4.1.11"
+  },
+  "dependencies": {
+    "commander": "^15.0.0",
+    "execa": "^10.0.1"
   }
 }
