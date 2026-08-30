@@ -9,7 +9,7 @@ pnpm install
 pnpm dev
 ```
 
-## TODO:
+<!-- ## TODO:
 
 - [ ] Tests
 - [ ] Commands
@@ -39,51 +39,58 @@ pnpm dev
 - [ ] UI - CLI
   - [ ] Make it look acceptable
   - [ ] Convert to interactive if insufficent arguments
-- [ ] ~~UI - TUI~~ WIP
+- [ ] ~~UI - TUI~~ WIP -->
 
 ## TODO
 
 ### v0.1
+
 - [ ] CLI
-    - [ ] help
-    - [ ] version
-    - [ ] error handler
+  - [ ] help
+  - [ ] version
+  - [ ] error handler
 - [ ] FFmpeg infrastructure
-    - [ ] runner
-    - [ ] ffprobe
-    - [ ] process errors
+  - [ ] runner
+  - [ ] ffprobe
+  - [ ] process errors
 - [ ] Commands
-    - [ ] inspect
-        - [ ] Format the output  
-    - [ ] trim
-        - [ ] Start + end given
-        - [ ] Start given
-        - [ ] End given
-        - [ ] Invalid range
-        - [ ] Standardize time formats
-        - [ ] Output naming
+  - [ ] inspect
+    - [ ] Format the output
+  - [ ] trim
+    - [ ] Start + end given
+    - [ ] Start given
+    - [ ] End given
+    - [ ] Invalid range
+    - [ ] Standardize time formats
+    - [ ] Output naming
 - [ ] Tests
 
 ### v0.2
+
 - [ ] Commands + Tests
-    - [ ] Speed
-    - [ ] Convert
+  - [ ] Speed
+  - [ ] Convert
 
 ### v0.3
+
 - [ ] Commands + Tests
-    - [ ] Compress
-    - [ ] Concat
+  - [ ] Compress
+  - [ ] Concat
 
 ### v0.4
+
 - [ ] Commands + Tests
-    - [ ] Audio manipulation
-    - [ ] Subtitles
-    - [ ] Effects
+  - [ ] Audio manipulation
+  - [ ] Subtitles
+  - [ ] Effects
+
 ### v0.5
+
 - [ ] Interactive CLI
 
 ### v1.0
+
 - [ ] Stable release
-    - [ ] Test everything again
-    - [ ] Learn the AUR guidelines
-    - [ ] Publish to AUR
+  - [ ] Test everything again
+  - [ ] Learn the AUR guidelines
+  - [ ] Publish to AUR
