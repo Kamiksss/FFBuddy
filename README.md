@@ -9,49 +9,17 @@ pnpm install
 pnpm dev
 ```
 
-<!-- ## TODO:
-
-- [ ] Tests
-- [ ] Commands
-  - [ ] Trim
-    - [ ] General
-    - [ ] No start or end point
-    - [ ] Default names
-  - [ ] Speed manipulation
-  - [ ] Concat
-    - [ ] Same files
-    - [ ] Different files
-    - [ ] Dynamically find out about differences
-  - [ ] Convert
-    - [ ] Change file extension
-    - [ ] Change file video/audio codecs
-  - [ ] Compress
-    - [ ] Optimise file (e.g. lower the resolution)
-    - [ ] Hard-limit bitrate (atomic option)
-  - [ ] Effect (adding some effects like nocolors because why not)
-
-  - [ ] Handle stuff within a file container
-    - [ ] Delete audio
-    - [ ] Extract audio
-    - [ ] Add audio from separate file
-    - [ ] Add/remove subtitles
-      - [ ] Burn in permanent subtitles
-- [ ] UI - CLI
-  - [ ] Make it look acceptable
-  - [ ] Convert to interactive if insufficent arguments
-- [ ] ~~UI - TUI~~ WIP -->
-
 ## TODO
 
 ### v0.1
 
 - [ ] CLI
-  - [ ] help
-  - [ ] version
+  - [ x ] help
+  - [ x ] version
   - [ ] error handler
 - [ ] FFmpeg infrastructure
   - [ ] runner
-  - [ ] ffprobe
+  - [ x ] ffprobe
   - [ ] process errors
 - [ ] Commands
   - [ ] inspect

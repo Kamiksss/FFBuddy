@@ -196,7 +196,7 @@ function parseFrameRate(value: string | undefined): number | undefined {
 
   const parts = value.split("/");
 
-  if (parts.length === 2) {
+  if (parts.length !== 2) {
     return undefined;
   }
 
